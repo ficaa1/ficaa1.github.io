@@ -1,0 +1,171 @@
+{
+  "markers": [
+    [
+      0,
+      "Barič",
+      "Pogled preko Save na industrijski krug. Virtuelna kamera služi za orijentaciju.",
+      "Barič",
+      "A view across the Sava towards the industrial site. The virtual camera sets the scene."
+    ],
+    [
+      225,
+      "Prva dojava",
+      "U 03:14 prijavljena je eksplozija u bloku A. Vreme izbijanja požara ostaje nepoznato.",
+      "First emergency call",
+      "At 03:14 a caller reported an explosion in Block A. The time the fire started is unknown."
+    ],
+    [
+      465,
+      "Mogući tok požara",
+      "Ubrzana ilustracija. Početak požara i put njegovog širenja nisu snimljeni.",
+      "How the fire may have spread",
+      "This sequence is sped up. The recordings show neither how the fire started nor how it spread."
+    ],
+    [
+      990,
+      "Pogled iz kamiona",
+      "Snimak iz kabine teče bez prekida do 02:36,500. Na samom početku već se vidi vatra.",
+      "The view from the truck",
+      "The fire is already visible. The truck recording plays without interruption until 02:36.500."
+    ],
+    [
+      1056,
+      "Prvi veliki bljesak",
+      "Prvi veliki bljesak u dostavljenom snimku. Ranijih detonacija je već bilo.",
+      "First large flash",
+      "This is the first large flash in the truck recording. Other explosions had already been reported."
+    ],
+    [
+      1403,
+      "Prvi udar u kabini",
+      "Od bljeska do udara prošlo je oko 11,57 sekundi. To odgovara udaljenosti od oko 3,8 km.",
+      "First impact in the cab",
+      "About 11.57 seconds pass between the flash and the sound. That suggests a distance of roughly 3.8 km."
+    ],
+    [
+      1860,
+      "Prilaz na A2",
+      "Severni prilaz iz pravca Surčina odgovara krivini puta. Moguć je i prilaz sa jugozapada.",
+      "On the A2 motorway",
+      "The bend fits the northern approach from Surčin. The truck could also have been approaching from the southwest."
+    ],
+    [
+      2220,
+      "Tri manja bljeska",
+      "Isti vremenski pomak od 4,668 sekundi poravnava sve tri promene svetline u dvorištu i kamionu.",
+      "Three smaller flashes",
+      "Shifting one recording by 4.668 seconds brings all three changes in brightness into alignment in the yard and truck footage."
+    ],
+    [
+      2730,
+      "Kopovi kod Lazarevca",
+      "Kopovi su južno od Bariča. Na ovom snimku nema potvrde da je reč o istom trenutku.",
+      "The Lazarevac mines",
+      "The mines lie south of Barič. The timing of this particular recording remains unconfirmed."
+    ],
+    [
+      3105,
+      "Obilazak oko Bariča",
+      "Kamera prelazi sa juga na sever. Redosled dima i svetla u slici menja se sa uglom gledanja.",
+      "Around Barič",
+      "As the camera moves from south to north, the light and smoke appear to switch sides."
+    ],
+    [
+      3819,
+      "Dim i novi sjaj",
+      "Izdvojena slika i tekući snimak su iz istog kamiona. Položaj oblaka dima ne određuje mesto eksplozije.",
+      "Smoke and a new glow",
+      "The still and the moving image both come from the truck. The cloud of smoke cannot pinpoint where the explosion occurred."
+    ],
+    [
+      4145,
+      "Kasniji veliki bljesak",
+      "Između dva velika bljeska na snimku iz kamiona prošlo je 102,935 s. Pri 30 kadrova u sekundi prvi kadar sa drugim bljeskom u ovom delu filma pada oko 17 ms posle njegove izvorne oznake.",
+      "The later large flash",
+      "The gap in the truck recording is 102.935 seconds. At 30 frames per second, the first frame showing this flash in the main sequence falls about 17 ms after the original timestamp."
+    ],
+    [
+      4499,
+      "Drugi udar u kabini",
+      "Drugo kašnjenje od oko 11,83 sekunde daje približno 3,9 km do kamiona.",
+      "Second impact in the cab",
+      "The second delay of about 11.83 seconds puts the truck roughly 3.9 km away."
+    ],
+    [
+      4695,
+      "Dva snimka iz Uba",
+      "Ista kamera pokazuje 03:40:36 i 03:42:19. Razmak je 103 sekunde. Tačnost sata nije proverena.",
+      "Two clips from Ub",
+      "The same camera reads 03:40:36 and 03:42:19, a gap of 103 seconds. The clock has not been independently checked."
+    ],
+    [
+      5055,
+      "Četiri ugla",
+      "Četiri snimka su poravnata prema svetlosti. Izvorni satovi nisu bili sinhronizovani za potrebe snimanja.",
+      "Four angles",
+      "Light from the later flash provides a common reference point. The cameras did not share a synchronized clock."
+    ],
+    [
+      5175,
+      "Zajednički trenutak",
+      "Izabrani su najbliži izvorni kadrovi velikog bljeska iz četiri ugla. Njihove brzine snimanja se razlikuju.",
+      "A shared moment",
+      "These are the closest frames to the large flash from four viewpoints. The original cameras recorded at different frame rates."
+    ],
+    [
+      5415,
+      "Satelitski snimci",
+      "Prikazana mera od 500 m služi za čitanje razmere. Tačan razmak izvora dva snimljena bljeska nije utvrđen.",
+      "Satellite imagery",
+      "The 500 m bar shows the scale of the image. The distance between the sources of the two flashes is unknown."
+    ],
+    [
+      5625,
+      "Dan posle",
+      "Na snimku iz vazduha vidi se stanje nakon događaja. Uzrok i redosled oštećenja se iz njega ne mogu utvrditi.",
+      "The following day",
+      "The aerial footage shows the aftermath. It cannot establish the cause or the order in which the damage occurred."
+    ],
+    [
+      5790,
+      "Izvori i ograničenja",
+      "U atlasu su poređenja slika, vremenske oznake i izvori. Na interaktivnoj karti možete izabrati snimke prema položaju.",
+      "Sources and limitations",
+      "The atlas includes image comparisons, time references and sources. Use the map to explore the recordings by location."
+    ]
+  ],
+  "flash": [
+    1056,
+    2385,
+    2527,
+    2675,
+    4145
+  ],
+  "stops": [
+    [
+      1063,
+      1063,
+      600
+    ],
+    [
+      2220,
+      2820,
+      1080
+    ],
+    [
+      4260,
+      5940,
+      600
+    ],
+    [
+      4695,
+      6975,
+      960
+    ],
+    [
+      5055,
+      8295,
+      720
+    ]
+  ]
+}

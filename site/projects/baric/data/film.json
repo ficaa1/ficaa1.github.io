@@ -1,0 +1,297 @@
+{
+  "markers": [
+    [
+      0,
+      "Barič",
+      "Pogled preko Save na industrijski krug. Virtuelna kamera služi za orijentaciju.",
+      "Barič",
+      "A view across the Sava towards the industrial site. The virtual camera sets the scene."
+    ],
+    [
+      225,
+      "Prva dojava",
+      "U 03:14 prijavljena je eksplozija u bloku A. Vreme izbijanja požara ostaje nepoznato.",
+      "First emergency call",
+      "At 03:14 a caller reported an explosion in Block A. The time the fire started is unknown."
+    ],
+    [
+      465,
+      "Mogući tok požara",
+      "Ubrzana ilustracija. Početak požara i put njegovog širenja nisu snimljeni.",
+      "How the fire may have spread",
+      "This sequence is sped up. The recordings show neither how the fire started nor how it spread."
+    ],
+    [
+      990,
+      "Pogled iz kamiona",
+      "U kadru se već vidi vatra. Tri puta zaustavljamo vreme snimka radi objašnjenja. Posle svake pauze sledi naredni kadar, uz izvorni zvuk.",
+      "The view from the truck",
+      "The fire is already visible. The truck recording pauses three times for explanations, then resumes on the next frame with its original sound."
+    ],
+    [
+      1056,
+      "Prvi veliki bljesak",
+      "Prvi veliki bljesak u dostavljenom snimku. Ranijih detonacija je već bilo.",
+      "First large flash",
+      "This is the first large flash in the truck recording. Other explosions had already been reported."
+    ],
+    [
+      1063,
+      "Put talasa",
+      "Slika je zadržana oko 0,2 sekunde posle početka velikog bljeska u kabini. Animacija prati približno vreme putovanja zvuka. Linija na karti ne označava granicu štete.",
+      "The wave travels outwards",
+      "The film pauses about 0.2 seconds into the flash. The line shows how far sound could have travelled. The extent of the damage is unknown."
+    ],
+    [
+      1535,
+      "Dolazak do kamiona",
+      "Do prvog snažnog zvuka u kabini proteklo je 11,565 s snimka. Pravac je procenjen po putu. Tačan položaj kamiona nije poznat.",
+      "Sound reaches the truck",
+      "The first loud impact follows the flash by 11.565 seconds. The bend in the road suggests a direction. The exact location of the truck is unknown."
+    ],
+    [
+      1663,
+      "Nastavak snimka",
+      "Od ovog kadra do udara u kabini ponovo teče stvarno vreme. Izvorni glasovi i zvukovi sačuvani su u oba izdanja.",
+      "The recording resumes",
+      "The footage now runs in real time until the impact. Both cuts keep the original voices and sounds."
+    ],
+    [
+      2003,
+      "Prvi udar u kabini",
+      "Od bljeska do udara prošlo je oko 11,57 sekundi. To odgovara udaljenosti od oko 3,8 km.",
+      "First impact in the cab",
+      "About 11.57 seconds pass between the flash and the sound. That suggests a distance of roughly 3.8 km."
+    ],
+    [
+      2460,
+      "Prilaz na A2",
+      "Severni prilaz iz pravca Surčina odgovara krivini puta. Moguć je i prilaz sa jugozapada.",
+      "On the A2 motorway",
+      "The bend fits the northern approach from Surčin. The truck could also have been approaching from the southwest."
+    ],
+    [
+      2820,
+      "Brzina zvuka",
+      "Na aerodromu u Surčinu u 03:30 i 04:00 bilo je 1 °C. Na putu od 3,8 km u mirnom vazduhu zvuk bi stigao oko 0,4 s kasnije nego pri 20 °C.",
+      "The speed of sound",
+      "Surčin airport recorded 1 °C at 03:30 and 04:00. In still air, sound would take about 0.4 seconds longer to travel 3.8 km at 1 °C than at 20 °C."
+    ],
+    [
+      3141,
+      "Merenje iznad Košutnjaka",
+      "Balon je poleteo oko 00:16, više od tri sata pre najjačeg potresa i oko 18 km od Bariča. Prikazan je profil iz stvarnih merenja.",
+      "Above Košutnjak",
+      "A weather balloon took these measurements. It launched at about 00:16, more than three hours before the strongest tremor and about 18 km from Barič."
+    ],
+    [
+      3327,
+      "Moguća inverzija",
+      "Ako temperatura s visinom raste, zvuk može da skrene ka tlu. Profil iz Košutnjaka ne potvrđuje takav sloj u to vreme uz Savu.",
+      "A possible temperature inversion",
+      "When temperature rises with height, sound can bend back towards the ground. The earlier Košutnjak readings cannot establish conditions by the Sava at the time."
+    ],
+    [
+      3562,
+      "Odraz sa Save",
+      "Direktni zvuk i zvuk koji se odbija od vode mogu da se pojačaju ili delimično ponište. Za naselje nema merenja koja bi pokazala koliki je bio doprinos reke.",
+      "Reflections from the Sava",
+      "Sound reflected off the water can reinforce or partly cancel the direct sound. No measurements tell us how much the river affected what residents heard."
+    ],
+    [
+      3900,
+      "Tri manja bljeska",
+      "Isti vremenski pomak od 4,668 sekundi poravnava sve tri promene svetline u dvorištu i kamionu.",
+      "Three smaller flashes",
+      "Shifting one recording by 4.668 seconds brings all three changes in brightness into alignment in the yard and truck footage."
+    ],
+    [
+      4410,
+      "Kopovi kod Lazarevca",
+      "Kopovi su južno od Bariča. Na ovom snimku nema potvrde da je reč o istom trenutku.",
+      "The Lazarevac mines",
+      "The mines lie south of Barič. The timing of this particular recording remains unconfirmed."
+    ],
+    [
+      4785,
+      "Obilazak oko Bariča",
+      "Kamera prelazi sa juga na sever. Redosled dima i svetla u slici menja se sa uglom gledanja.",
+      "Around Barič",
+      "As the camera moves from south to north, the light and smoke appear to switch sides."
+    ],
+    [
+      5499,
+      "Dim i novi sjaj",
+      "Izdvojena slika i tekući snimak su iz istog kamiona. Položaj oblaka dima ne određuje mesto eksplozije.",
+      "Smoke and a new glow",
+      "The still and the moving image both come from the truck. The cloud of smoke cannot pinpoint where the explosion occurred."
+    ],
+    [
+      5825,
+      "Kasniji veliki bljesak",
+      "Između dva velika bljeska na snimku iz kamiona prošlo je 102,935 s. Pri 30 kadrova u sekundi prvi kadar sa drugim bljeskom u ovom delu filma pada oko 17 ms posle njegove izvorne oznake.",
+      "The later large flash",
+      "The gap in the truck recording is 102.935 seconds. At 30 frames per second, the first frame showing this flash in the main sequence falls about 17 ms after the original timestamp."
+    ],
+    [
+      5940,
+      "Pritisak i staklo",
+      "Zadržan je snimak iz kamiona. Sledi usporena 3D ilustracija mogućeg loma stakla u izmišljenoj sobi.",
+      "Pressure and glass",
+      "The truck recording pauses for a slow-motion illustration of how a window might break. The room is fictional."
+    ],
+    [
+      6114,
+      "Lom prozora",
+      "Kadar prvog loma u 3D ilustraciji. Krhotine mogu nastati i u samoj kući. Broj, oblik i putanje komada nisu mereni u Bariču.",
+      "A window breaks",
+      "The first crack in the 3D illustration. Debris can come from inside a home. No one measured the number, shape or paths of these fragments in Barič."
+    ],
+    [
+      6329,
+      "Iskazi stanovnika",
+      "RTS i BBC zabeležili su svedočenja o izbijenim prozorima, oštećenju krova i posekotinama. Ti iskazi se ne mogu pripisati jednom konkretnom bljesku.",
+      "Residents’ accounts",
+      "Residents told RTS and the BBC about blown-out windows, roof damage and cuts. We cannot link any particular injury or damage to a specific flash."
+    ],
+    [
+      6540,
+      "Ponovo u kabini",
+      "Sledi snažan zvuk zabeležen u kabini. Od poslednjeg velikog bljeska do tog zvuka proteklo je približno 11,83 s izvornog snimka.",
+      "Back in the cab",
+      "A loud impact follows. In the original recording it comes about 11.83 seconds after the later large flash."
+    ],
+    [
+      6779,
+      "Drugi udar u kabini",
+      "Drugo kašnjenje od oko 11,83 sekunde daje približno 3,9 km do kamiona.",
+      "Second impact in the cab",
+      "The second delay of about 11.83 seconds puts the truck roughly 3.9 km away."
+    ],
+    [
+      6975,
+      "Dva puta do Avale",
+      "Seizmička stanica je udaljena oko 18 km. Prvi signal kroz tlo stigao je za oko 3,9 s prema automatskoj proceni. Oko 54 s za zvuk dobija se računski.",
+      "Two paths to Avala",
+      "The station is about 18 km away. Its automated reading puts the first arrival through the ground at about 3.9 seconds. Sound through the air would take an estimated 54 seconds."
+    ],
+    [
+      7237,
+      "Lokalna magnituda 2,8",
+      "Zavod je objavio seizmogram sa Avale. Magnituda opisuje podrhtavanje tla. Ne znamo koliki se deo energije preneo na tlo.",
+      "Local magnitude 2.8",
+      "The Serbian Seismological Survey published the Avala seismogram. Magnitude describes ground motion. The fraction of the explosion’s energy transferred to the ground is unknown."
+    ],
+    [
+      7459,
+      "Bejrut 2020.",
+      "Rigby i saradnici su analizirali 16 snimaka. Njihova najbolja procena iznosi 500 tona TNT ekvivalenta. Rezultati drugih metoda variraju.",
+      "Beirut, 2020",
+      "Rigby and colleagues analysed 16 videos. Their best estimate was 500 tonnes of TNT equivalent. Other methods give different estimates."
+    ],
+    [
+      7698,
+      "Šta znamo za Barič?",
+      "Broj od 15 do 25 tona potiče iz opisa snimka iz Uba. Nema proverljivog proračuna. Stvarni odnos prema Bejrutu ostaje nepoznat.",
+      "What do we know about Barič?",
+      "The figure of 15 to 25 tonnes comes from a caption on the Ub footage. There is no verifiable calculation behind it. The ratio to Beirut remains unknown."
+    ],
+    [
+      7935,
+      "Dva snimka iz Uba",
+      "Ista kamera pokazuje 03:40:36 i 03:42:19. Razmak je 103 sekunde. Tačnost sata nije proverena.",
+      "Two clips from Ub",
+      "The same camera reads 03:40:36 and 03:42:19, a gap of 103 seconds. The clock has not been independently checked."
+    ],
+    [
+      8295,
+      "Tri kamere u BiH",
+      "Položaji se odnose na mesta koja navode izdavači. Svaki odlomak je zasebno zaustavljen na odsjaju. Satovi nisu sinhronizovani.",
+      "Three cameras in Bosnia and Herzegovina",
+      "The locations come from the publishers. Each clip pauses separately on the glow. The camera clocks were not synchronized."
+    ],
+    [
+      8467,
+      "Satovi na snimcima",
+      "U izabranom kadru iz Bijeljine još piše 03:40:36. Odsjaj je vidljiv i u narednoj sekundi. Na Plehanu i u Vlasenici u vreme odsjaja očitava se 03:40:37.",
+      "Reading the clocks",
+      "The selected frame from Bijeljina still reads 03:40:36. The glow continues into the next second. The Plehan and Vlasenica clocks show 03:40:37 during the glow."
+    ],
+    [
+      8669,
+      "Provera razmaka",
+      "U kabini je razmak 102,935 s, u Ubu 103 s, a između dva automatska seizmička zapisa 103,3 s. U obrađenom katalogu nema posebnog unosa za drugi trenutak.",
+      "Checking the gap",
+      "The gap is 102.935 seconds in the truck, 103 seconds in Ub and 103.3 seconds between two automated seismic records. The reviewed catalogue has no separate entry for the second time."
+    ],
+    [
+      9015,
+      "Četiri ugla",
+      "Četiri snimka su poravnata prema svetlosti. Izvorni satovi nisu bili sinhronizovani za potrebe snimanja.",
+      "Four angles",
+      "Light from the later flash provides a common reference point. The cameras did not share a synchronized clock."
+    ],
+    [
+      9135,
+      "Zajednički trenutak",
+      "Izabrani su najbliži izvorni kadrovi velikog bljeska iz četiri ugla. Njihove brzine snimanja se razlikuju.",
+      "A shared moment",
+      "These are the closest frames to the large flash from four viewpoints. The original cameras recorded at different frame rates."
+    ],
+    [
+      9375,
+      "Satelitski snimci",
+      "Prikazana mera od 500 m služi za čitanje razmere. Tačan razmak izvora dva snimljena bljeska nije utvrđen.",
+      "Satellite imagery",
+      "The 500 m bar shows the scale of the image. The distance between the sources of the two flashes is unknown."
+    ],
+    [
+      9585,
+      "Dan posle",
+      "Na snimku iz vazduha vidi se stanje nakon događaja. Uzrok i redosled oštećenja se iz njega ne mogu utvrditi.",
+      "The following day",
+      "The aerial footage shows the aftermath. It cannot establish the cause or the order in which the damage occurred."
+    ],
+    [
+      9750,
+      "Izvori i ograničenja",
+      "Metod, vremenske oznake i izvori su u beleškama uz oba izdanja. Na interaktivnoj karti možete izabrati snimak prema položaju.",
+      "Sources and limitations",
+      "The notes cover the method, time references and sources for both cuts. Use the map to explore the recordings by location."
+    ]
+  ],
+  "flash": [
+    1056,
+    4065,
+    4207,
+    4355,
+    5825
+  ],
+  "stops": [
+    [
+      1063,
+      1063,
+      600
+    ],
+    [
+      2220,
+      2820,
+      1080
+    ],
+    [
+      4260,
+      5940,
+      600
+    ],
+    [
+      4695,
+      6975,
+      960
+    ],
+    [
+      5055,
+      8295,
+      720
+    ]
+  ]
+}

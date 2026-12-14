@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barič · 103 sekunde između dva bljeska – Filip Biljić</title>
+<meta name="description" content="Snimci eksplozija u Bariču 12. decembra 2026. godine, 3D rekonstrukcija i interaktivna karta sa 25 odlomaka.">
+<meta name="theme-color" content="#0b1014">
+<meta property="og:image" content="https://www.filipbiljic.com/projects/baric/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="3D rekonstrukcija pogleda na Barič preko Save.">
+<link rel="alternate" hreflang="en" href="https://www.filipbiljic.com/projects/baric/?lang=en">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="baric.css">
+<!-- page-meta:start -->
+<meta property="og:title" content="Barič · 103 sekunde između dva bljeska – Filip Biljić">
+<meta property="og:description" content="Snimci eksplozija u Bariču 12. decembra 2026. godine, 3D rekonstrukcija i interaktivna karta sa 25 odlomaka.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.filipbiljic.com/projects/baric/">
+<meta property="og:site_name" content="Filip Biljić">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Barič · 103 sekunde između dva bljeska – Filip Biljić">
+<meta name="twitter:description" content="Snimci eksplozija u Bariču 12. decembra 2026. godine, 3D rekonstrukcija i interaktivna karta sa 25 odlomaka.">
+<meta name="twitter:image" content="https://www.filipbiljic.com/projects/baric/img/share.jpg">
+<meta name="twitter:image:alt" content="3D rekonstrukcija pogleda na Barič preko Save.">
+<link rel="canonical" href="https://www.filipbiljic.com/projects/baric/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- page-meta:end -->
+</head>
+<body>
+<a href="#film" class="skip" data-en="Skip to film">Pređi na film</a>
+<header class="wrap mast" id="vrh">
+  <a class="back" href="../../projects.html#baric"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span data-en="Projects">Projekti</span></a>
+  <nav aria-label="Main"><a href="#film">Film</a><a href="#snimci" data-en="360° views">Snimci 360°</a><a href="#izvori" data-en="Sources">Izvori</a></nav>
+  <a href="?lang=en" id="language" lang="en" hreflang="en" aria-label="EN · English">EN</a>
+</header>
+<main>
+<section id="film" aria-labelledby="heading">
+  <div class="screen" id="screen">
+    <div id="cover">
+      <picture>
+        <source media="(max-width:660px)" srcset="img/mobile.webp">
+        <img src="img/cover.webp" alt="" width="1360" height="765" fetchpriority="high">
+      </picture>
+      <div class="wrap intro">
+        <div class="dateline"><time datetime="2026-12-12" data-en="12 December 2026">12. decembar 2026.</time></div>
+        <h1 id="heading">Barič</h1>
+        <p class="subtitle" data-en="103 seconds between two flashes">103 sekunde između dva bljeska</p>
+        <div class="start">
+          <button type="button" class="play" id="watch" aria-describedby="warning">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 4 13 8-13 8Z"/></svg>
+            <span data-en="Play film">Pusti film</span>
+            <span class="time" id="run">05:34</span>
+          </button>
+        </div>
+        <p id="warning"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20L12 3Zm0 6v5m0 3v.1"/></svg><span data-en="Bright flashes and loud impacts">Jaki bljeskovi i glasni udari</span></p>
+      </div>
+      <div class="wrap plate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg><span data-en="3D reconstruction">3D rekonstrukcija</span></div>
+    </div>
+    <div class="cinema">
+      <video id="movie" controls playsinline preload="none" width="1920" height="1080" crossorigin="anonymous" aria-label="Barič, 103 sekunde između dva bljeska" data-en-label="Barič, 103 seconds between two flashes" aria-describedby="warning" poster="img/cover.webp" src="https://photos.filipbiljic.com/projects/baric/20261214/film.mp4">
+        <track kind="captions" src="subtitles/film.sr.vtt" srclang="sr" label="Srpski">
+        <track kind="subtitles" src="subtitles/film.en.vtt" srclang="en" label="English">
+      </video>
+    </div>
+  </div>
+  <div class="wrap">
+    <p id="film-error" class="error" hidden role="alert"><span data-en="The player could not load this video.">Snimak nije mogao da se učita.</span> <a href="https://photos.filipbiljic.com/projects/baric/20261214/film.mp4" id="direct" data-en="Open the video">Otvori video</a></p>
+    <div class="film-tools enhanced">
+      <div class="edition" role="group" aria-label="Izdanje" data-en-label="Edition">
+        <button type="button" data-cut="film" aria-pressed="true"><span data-en="With explanations">Sa objašnjenjima</span> <span class="time">05:34</span></button>
+        <button type="button" data-cut="continuous" aria-pressed="false"><span data-en="Continuous">Bez pauza</span> <span class="time">03:22</span></button>
+      </div>
+      <button id="inspect" type="button" aria-expanded="false" aria-controls="reader" class="text-button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2ZM6 4v16M18 4v16M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
+        <span data-en="Frame by frame">Kadar po kadar</span><span class="expand" aria-hidden="true"></span>
+      </button>
+    </div>
+    <section id="reader" class="reader" hidden aria-label="Pregled kadar po kadar" data-en-label="Frame inspector">
+      <div class="trackbar" dir="ltr"><input type="range" id="ruler" min="0" max="10019" value="0" step="1" aria-label="Kadar filma" data-en-label="Film frame"></div>
+      <div class="transport">
+        <output aria-live="off" id="clock" class="time" for="ruler">00:00,000</output>
+        <a id="frame-link" href="#kadar-0" class="time"><span id="counter"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-5-2 2-2a5 5 0 0 1 7 7l-2 2m-3 3-2 2a5 5 0 0 1-7-7l2-2"/></svg></a>
+        <div class="stepper">
+          <button type="button" id="prev" aria-label="−1 · Prethodni kadar" data-en-label="−1 · Previous frame">−1</button>
+          <button type="button" id="next" aria-label="+1 · Sledeći kadar" data-en-label="+1 · Next frame">+1</button>
+          <select id="speed" aria-label="Brzina reprodukcije" data-en-label="Playback speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select>
+        </div>
+      </div>
+      <div class="readout"><div><h2 id="moment"></h2><p id="annotation"></p></div><div class="origin"><h3 data-en="Time in the source clip">Vreme u izvornom snimku</h3><div id="stamps"></div></div></div>
+      <p class="subtle" data-en="Use the left and right arrows to step one frame. Orange marks show flashes in the truck recording. Blue bars show pauses for explanations.">Strelice levo i desno pomeraju snimak za jedan kadar. Narandžaste oznake pokazuju bljeskove u snimku iz kamiona. Plave trake označavaju pauze za objašnjenja.</p>
+    </section>
+    <section class="chapters enhanced" aria-labelledby="chapter-title">
+      <div class="line"><h2 id="chapter-title" data-en="Chapters">Poglavlja</h2>
+        <button id="show-all" type="button" class="text-button" aria-expanded="false" aria-controls="all-markers"><span data-en="All moments">Svi trenuci</span><span class="expand" aria-hidden="true"></span></button>
+      </div>
+      <div class="strip" id="strip"></div>
+      <div id="all-markers" hidden></div>
+    </section>
+  </div>
+</section>
+<section class="wrap atlas enhanced" id="snimci" aria-labelledby="atlas-title">
+  <div class="line">
+    <h2 id="atlas-title" data-en="Views of Barič">Pogledi na Barič</h2>
+    <div class="modes" role="group" aria-label="Prikaz" data-en-label="View">
+      <button data-view="map" aria-pressed="true" data-en="Map">Karta</button>
+      <button data-view="orbit" aria-pressed="false" data-en="360° view">Krug 360°</button>
+      <button data-view="compare" aria-pressed="false" data-en="Four angles">Četiri ugla</button>
+    </div>
+  </div>
+  <div class="explorer" id="explorer">
+    <div class="world">
+      <div class="scene" id="scene">
+        <img id="earth" src="img/local.webp" width="1600" height="900" alt="" loading="lazy" draggable="false">
+        <svg id="map" viewBox="0 0 960 540" role="group" aria-label="Približni položaji kamera" data-en-label="Approximate camera locations"></svg>
+        <video id="orbit" playsinline muted preload="none" aria-hidden="true" hidden></video>
+        <div class="view-label" id="zone"></div>
+        <div class="compass" aria-hidden="true"><svg viewBox="0 0 60 60"><g id="rose"><circle cx="30" cy="30" r="20"/><path d="m30 12 4 18h-8Z"/><path d="M30 48 26 30h8Z"/><text id="north" x="30" y="9" text-anchor="middle" fill="currentColor">S</text></g></svg></div>
+        <p class="orbit-tip" hidden data-en="Drag to rotate">Povucite za rotaciju</p>
+      </div>
+      <div class="orbit-tools" hidden dir="ltr">
+        <button id="turn" type="button" aria-label="180° · Pogled sa suprotne strane" data-en-label="180° · View from the opposite side">180°</button>
+        <input id="rotation" type="range" min="0" max="359" step="1" value="8" aria-label="Ugao oko Bariča" data-en-label="Angle around Barič">
+        <output id="degrees" class="time" for="rotation">008°</output>
+        <button type="button" id="reset-view" aria-label="Vrati se na smer kamere" data-en-label="Return to camera direction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 3 8M3 5v6h6"/></svg></button>
+      </div>
+      <div id="regions" role="group" aria-label="Oblast" data-en-label="Region">
+        <button data-world="local" aria-pressed="true">Barič</button>
+        <button data-world="valley" aria-pressed="false" data-en="Belgrade and Kolubara">Beograd i Kolubara</button>
+        <button data-world="balkan" aria-pressed="false" data-en="Further afield">Šira oblast</button>
+      </div>
+    </div>
+    <div class="angle">
+      <div class="witness">
+        <div id="clip-cover">
+          <img alt="" id="still" loading="lazy">
+          <span id="number" class="time">01 / 25</span>
+          <button id="clip-play" type="button" aria-label="Pusti odlomak" data-en-label="Play excerpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 4 13 8-13 8Z"/></svg></button>
+          <span id="clip-time" class="time"></span>
+        </div>
+        <video id="clip" playsinline muted controls preload="none" hidden></video>
+      </div>
+      <div class="pickers">
+        <button type="button" id="previous-clip" aria-label="Prethodni odlomak" data-en-label="Previous clip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <select id="pick" aria-label="Izaberite snimak" data-en-label="Choose a recording"></select>
+        <button type="button" id="next-clip" aria-label="Sledeći odlomak" data-en-label="Next clip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div id="comparison" hidden>
+    <video id="quad" playsinline muted controls preload="none" width="1280" height="720" aria-label="Četiri snimka kasnijeg bljeska" data-en-label="Four recordings of the later flash"></video>
+    <div class="transport"><span data-en="Time from flash">Od bljeska</span><output aria-live="off" id="offset" class="time">−4,00 s</output>
+      <div class="stepper">
+        <button id="minus" aria-label="−1 · Prethodni kadar" data-en-label="−1 · Previous frame">−1</button>
+        <button id="sync" data-en="Flash">Bljesak</button>
+        <button id="plus" aria-label="+1 · Sledeći kadar" data-en-label="+1 · Next frame">+1</button>
+        <button id="slow" aria-label="1× · Brzina reprodukcije" data-en-label="1× · Playback speed">1×</button>
+      </div>
+    </div>
+  </div>
+  <p id="atlas-error" class="error" role="alert" hidden></p>
+  <div class="source-row">
+    <div><h3 id="camera" aria-live="polite"></h3><p class="distance" id="distance"></p></div>
+    <div><p id="description"></p><div id="credit"></div></div>
+  </div>
+  <details class="legend">
+    <summary data-en="How to read the map">Kako čitati kartu</summary>
+    <p data-en="The 25 clips include several recordings from the same camera. A circle indicates an approximate area. When only a distance is known, the circle is centred on Barič. The location of a particular home or camera is not established.">Među 25 odlomaka ima više zapisa sa iste kamere. Krug označava širu oblast. Kada znamo samo približnu udaljenost, centar kruga je u Bariču. Tačan položaj pojedinačnih kuća i kamera nije utvrđen.</p>
+    <p data-en="The 3D view turns clockwise from north around the industrial area. Terrain is exaggerated. The fires and smoke illustrate perspective. Their positions and heights have not been independently measured.">Ugao u 3D prikazu meri se od severa u smeru kazaljke na satu, gledano iz Bariča. Reljef je uvećan. Vatra i dim služe poređenju perspektive. Njihovi položaji i visine nisu nezavisno izmereni.</p>
+    <p data-en="Excerpts are silent and contain sudden flashes. Links lead to the credited publishers.">Odlomci su bez zvuka i sadrže nagle bljeskove. Izvori vode do objava autora i medija.</p>
+    <p class="credits">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://openfreemap.org/">OpenFreeMap</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a> · <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> · <a href="https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9">Esri</a> · <a href="https://www.geonames.org/">GeoNames</a></p>
+  </details>
+</section>
+<section id="izvori" class="wrap resources" aria-labelledby="sources-title">
+  <h2 id="sources-title" data-en="Sources and measurements">Izvori i merenja</h2>
+  <div class="notes">
+    <div>
+      <p><span data-en="Belgrade firefighters received the first report of an explosion at the Prva iskra factory at">Beogradski vatrogasci primili su prvu dojavu o eksploziji u fabrici „Prva iskra” u</span> <a href="https://www.mup.gov.rs/wps/portal/sr/aktuelno/aktivnosti/c716938e-9939-42e5-8960-52e28757e7ec">03:14</a>. <a href="https://www.mup.gov.rs/wps/portal/sr/aktuelno/aktivnosti/d7f7cf95-7d54-47c7-8c26-556a60c77dd5" data-en="By the evening of 13 December, Serbia’s Interior Ministry had confirmed 14 deaths.">Do večeri 13. decembra MUP je potvrdio 14 smrtnih slučajeva.</a></p>
+      <p data-en="A truck driver recorded two large flashes 102.935 seconds apart. A camera in Ub shows a gap of 103 seconds. The driver heard the first impact about 11.6 seconds after the flash, suggesting a distance of roughly four kilometres.">Na snimku iz kamiona dva velika bljeska deli 102,935 sekundi. Sat kamere u Ubu pokazuje razmak od 103 sekunde. Prvi udar u kabini čuje se oko 11,6 sekundi posle bljeska, što odgovara udaljenosti od oko četiri kilometra.</p>
+      <p data-en="The fire is already visible as the recording begins. The reconstruction illustrates one possible sequence. The cause, the precise locations of the two flashes and a reliable TNT equivalent remain unknown.">Vatra se vidi već na početku snimka. Rekonstrukcija prikazuje jedan mogući sled događaja. Uzrok požara, tačna mesta dva bljeska i pouzdan TNT ekvivalent ostaju nepoznati.</p>
+      <p class="subtle" data-en="Reporting checked on 14 December 2026. The recordings belong to their credited authors and publishers.">Izvori su provereni 14. decembra 2026. Prava na snimke zadržavaju navedeni autori i izdavači.</p>
+    </div>
+    <div class="files">
+      <a href="https://photos.filipbiljic.com/projects/baric/20261214/science.pdf"><span data-en="Sound, glass and seismic data">Zvuk, staklo i seizmogram</span><small>PDF · SR ↗</small></a>
+      <a href="https://photos.filipbiljic.com/projects/baric/20261214/atlas.pdf"><span data-en="Camera positions and timing">Položaji kamera i vreme</span><small>PDF · SR ↗</small></a>
+      <a href="https://photos.filipbiljic.com/projects/baric/20261214/evidence.pdf"><span data-en="Evidence and sources in English">Dokazi i izvori na engleskom</span><small>PDF · EN ↗</small></a>
+      <a href="data/film.csv" download="Baric-3D-nauka-vremena.csv"><span data-en="Frame times · 05:34">Vremena kadrova · 05:34</span><small>CSV ↓</small></a>
+      <a href="data/continuous.csv" download="Baric-3D-vremena.csv"><span data-en="Frame times · 03:22">Vremena kadrova · 03:22</span><small>CSV ↓</small></a>
+    </div>
+  </div>
+  <details class="timing enhanced">
+    <summary data-en="How the 103 seconds were measured">Kako su izmerene 103 sekunde</summary>
+    <p data-en="The first row shows elapsed time in the truck recording. The second timestamp opens the four-angle replay at the exact source frame. The other rows use local time (CET).">Prvi red prikazuje vreme od početka snimka iz kamiona. Druga oznaka vodi do tačnog izvornog kadra u prikazu iz četiri ugla. Ostala dva reda prikazuju lokalno vreme (CET).</p>
+    <dl>
+      <div>
+        <dt data-en="Truck recording">Snimak iz kamiona</dt>
+        <dd><a href="#kadar-1056" data-en="00:03.100">00:03,100</a> <span>→</span> <a href="#kadar-9135" data-en="01:46.035">01:46,035</a></dd>
+        <dd data-en="102.935 s">102,935 s</dd>
+      </div>
+      <div>
+        <dt data-en="Camera in Ub">Kamera u Ubu</dt>
+        <dd><a href="#snimak-ub1">03:40:36</a> <span>→</span> <a href="#snimak-ub2">03:42:19</a></dd>
+        <dd>103 s</dd>
+      </div>
+      <div>
+        <dt data-en="Preliminary seismic records">Preliminarni seizmički zapisi</dt>
+        <dd><a href="https://www.seismo.gov.rs/Alerts/sss2026ygnw_info.html" data-en="03:40:37.3">03:40:37,3</a> <span>→</span> <a href="https://www.seismo.gov.rs/Alerts/tableCyr.php" data-en="03:42:20.6">03:42:20,6</a></dd>
+        <dd data-en="103.3 s">103,3 s</dd>
+      </div>
+    </dl>
+    <p><span data-en="A constant clock error cancels out when we subtract two readings. The similar intervals alone cannot establish that the seismic records correspond to these flashes.">Stalna greška sata poništava se kada oduzmemo dva očitavanja. Sličan razmak sam po sebi ne dokazuje da seizmički zapisi odgovaraju baš tim bljeskovima.</span> <a href="https://www.seismo.gov.rs/Locirani/Katalog.htm" data-en="The reviewed catalogue">Obrađeni katalog</a> <span data-en="has no separate entry for the second time.">nema zaseban unos za drugi trenutak.</span></p>
+    <p class="credits"><a href="https://www.seismo.gov.rs/Eksplozija.pdf" data-en="Serbian Seismological Survey bulletin">Saopštenje Republičkog seizmološkog zavoda</a> · <a href="https://www.seismo.gov.rs/Izve%C5%A1taj_za_medije_Baric.pdf" data-en="What magnitude measures">Šta meri magnituda</a> · <a href="https://doi.org/10.1007/s00193-020-00970-z" data-en="Beirut study, Rigby et al.">Studija o Bejrutu, Rigby i saradnici</a></p>
+  </details>
+  <details class="english">
+    <summary lang="en">English recap <span class="time">04:10</span></summary>
+    <p lang="en">An earlier account of the night, narrated in English. Includes bright flashes and loud impacts.</p>
+    <video id="english" playsinline controls width="1920" height="1080" preload="none" aria-label="Barič, 12 December 2026" crossorigin="anonymous" src="https://photos.filipbiljic.com/projects/baric/20261214/english.mp4">
+      <track kind="captions" src="subtitles/english.en.vtt" srclang="en" label="English">
+      <track kind="subtitles" src="subtitles/english.sr.vtt" srclang="sr" label="Srpski">
+    </video>
+  </details>
+</section>
+<noscript><p class="wrap"><a href="https://photos.filipbiljic.com/projects/baric/20261214/continuous.mp4">Film bez pauza · 03:22</a></p></noscript>
+</main>
+<footer class="wrap"><a href="../../index.html">Filip Biljić</a><a href="#vrh" data-en="Back to top ↑">Na vrh ↑</a></footer>
+<script type="module" src="baric.js"></script>
+</body>
+</html>
