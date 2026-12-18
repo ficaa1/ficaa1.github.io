@@ -31,7 +31,7 @@ const info = it => {
   const s = it.s, ar = +(s.ar || 1);
   return {
     ...it, ar, w: widths[s.title]?.w || ems(s.title), w2: widths[s.title]?.w2 || twoLines(s.title),
-    pic: s.coverFull || s.cover || '', clip: s.loopFull || s.loop || '', h: Math.round(1000 / ar),
+    pic: s.coverFull || s.cover || '', clip: s.pageVideo || s.loopFull || s.loop || '', h: Math.round(1000 / ar),
     // The waveform as 480 bar heights of two digits each, for the letters of a song without a picture.
     bars: s.wave && s.wave.p ? heights(s.wave.p).map(v => String(Math.min(99, Math.round(v * 99))).padStart(2, '0')).join('') : '',
   };
@@ -43,7 +43,7 @@ function letters(x, big, lazy) {
   let media = '';
   if (x.pic) {
     media = `<img ${lazy ? 'data-src' : 'src'}="${esc(x.pic)}" width="1000" height="${x.h}" alt="" decoding="async">` +
-      (x.clip && big ? `<video class="loop" data-src="${esc(x.clip)}" poster="${esc(x.pic)}" muted playsinline loop preload="none" disablepictureinpicture></video>` : '');
+      (x.clip && big ? `<video class="loop" data-src="${esc(x.clip)}" poster="${esc(x.pic)}" muted playsinline ${x.s.pageVideo ? 'data-sync' : 'loop'} preload="none" disablepictureinpicture></video>` : '');
   } else if (x.bars) media = `<canvas class="bars" data-bars="${x.bars}"></canvas>`;
   return `<span class="t">${esc(x.s.title)}</span>` + (media ? `<span class="inside" aria-hidden="true"><span class="media">${media}</span></span>` : '');
 }
@@ -75,7 +75,7 @@ function page(it) {
   let face = '';
   if (x.pic) {
     face = `<a data-up class="face" href="${esc(s.src)}" data-song="${n}" tabindex="-1" aria-hidden="true"><img src="${esc(x.pic)}" width="1000" height="${x.h}" alt="" loading="lazy" decoding="async">` +
-      (x.clip ? `<video class="loop" data-src="${esc(x.clip)}" poster="${esc(x.pic)}" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video>` : '') + `${glass}</a>`;
+      (x.clip ? `<video class="loop" data-src="${esc(x.clip)}" poster="${esc(x.pic)}" muted playsinline ${x.s.pageVideo ? 'data-sync' : 'loop'} preload="none" disablepictureinpicture aria-hidden="true"></video>` : '') + `${glass}</a>`;
   } else if (s.wave && s.wave.p) {
     // Without a picture, the sleeve the music page draws for it: its bars set in lines like a page of text.
     face = `<a data-up class="face drawn" href="${esc(s.src)}" data-song="${n}" tabindex="-1" aria-hidden="true" style="--ar:1"><svg viewBox="0 0 ${SL.size} ${SL.size}" data-geo="${SL.cols}" focusable="false"><path class="ink" d="${sleevePath(s.wave.p)}"/><path class="heard" d=""/><path class="at" d=""/></svg>${glass}</a>`;

@@ -165,12 +165,44 @@
 
   // ---- The clip runs inside the letters while the song plays and the name is in view, and in the picture whole while
   // that is; it holds its frame when paused. Reduced motion keeps the stills.
+  let position = 0;
+  const askPlayer = () => document.dispatchEvent(new Event('player-ask'));
   function clips() {
+    if (!front.isConnected) return;
     [[name, seen.name], [face, seen.face]].forEach(([el, inView]) => {
       const v = el && el.querySelector('video.loop');
       if (!v) return;
-      if (!playing || calm() || !inView) { v.pause(); return; }
-      if (!v.getAttribute('src')) { v.src = v.dataset.src; v.addEventListener('playing', () => v.classList.add('on')); }
+      const sync = v.hasAttribute('data-sync');
+      if (calm() || !inView || (!playing && !(sync && position > 0))) {
+        v.pause();
+        if (sync && (calm() || (!playing && !position))) v.classList.remove('on');
+        return;
+      }
+      if (!v.getAttribute('src')) {
+        v.src = v.dataset.src;
+        if (sync) {
+          // Loading may take seconds. Ask for the current audio time before showing a frame.
+          v.preload = 'auto';
+          v.addEventListener('loadedmetadata', askPlayer, { once: true });
+          v.addEventListener('canplay', () => { if (!calm() && (playing || position)) v.classList.add('on'); });
+        } else v.addEventListener('playing', () => v.classList.add('on'));
+      }
+      if (sync) {
+        if (!v.readyState) return;
+        // Seek on jumps. Absorb small decode delays without restarting the decoder every tick.
+        const target = Math.min(position, v.duration);
+        const drift = target - v.currentTime;
+        const running = playing && !v.paused;
+        if (!playing || !v.seeking) {
+          const jump = Math.abs(drift) > (running ? 0.35 : 0.02);
+          const rate = running && !jump && Math.abs(drift) > 0.04 ? 1 + Math.sign(drift) * 0.08 : 1;
+          if (v.playbackRate !== rate) v.playbackRate = rate;
+          if (jump) v.currentTime = target;
+        }
+        if (v.readyState >= 3) v.classList.add('on');
+        if (!playing || position >= v.duration || v.ended) { v.pause(); return; }
+        if (!v.paused) return;
+      }
       v.play().catch(() => {});
     });
   }
@@ -180,6 +212,7 @@
     const on = i === N && (p || t > 0);
     len = on && d > 0 ? d : len0;
     playing = on && !!p;
+    position = i === N ? t : 0;
     main.classList.toggle('is-on', on);
     main.classList.toggle('is-playing', playing);
     lbl.textContent = playing ? 'Pause' : 'Play';
@@ -263,7 +296,12 @@
       if (img) { img.src = img.dataset.src; img.removeAttribute('data-src'); img.decode?.().then(() => cut(word), () => {}); }
     }), { rootMargin: '600px 0px' });
     if (word) near.observe(word);
-    const view = new IntersectionObserver(es => es.forEach(e => { seen[e.target === name ? 'name' : 'face'] = e.isIntersecting; }) || (clips(), glide()));
+    const view = new IntersectionObserver(es => {
+      if (!front.isConnected) return;
+      for (const e of es) seen[e.target === name ? 'name' : 'face'] = e.isIntersecting;
+      if (playing && front.querySelector('video[data-sync]')) askPlayer();
+      else { clips(); glide(); }
+    });
     view.observe(name);
     if (face) view.observe(face);
   } else if (word) {
@@ -293,5 +331,5 @@
   }
   // The player shows this page's song, unless one is already playing or part heard (site.js decides).
   document.dispatchEvent(new CustomEvent('player-select', { detail: { i: N } }));
-  document.dispatchEvent(new Event('player-ask'));
+  askPlayer();
 })();

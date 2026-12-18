@@ -10,7 +10,7 @@ const manifest = new URL('../site/music.json', import.meta.url);
 const base = (process.env.MUSIC_BASE || 'https://photos.filipbiljic.com/music').replace(/\/*$/, '/');
 const songs = JSON.parse(readFileSync(manifest, 'utf8'));
 for (const song of songs) {
-  for (const key of ['src', 'cover', 'coverFull', 'thumb']) {
+  for (const key of ['src', 'cover', 'coverFull', 'thumb', 'pageVideo']) {
     if (!song[key]) continue;
     const path = new URL(song[key], 'https://local.invalid/').pathname;
     if (!path.startsWith('/music/')) throw new Error(`Unexpected music path: ${song[key]}`);
